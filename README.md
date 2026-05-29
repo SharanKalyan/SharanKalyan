@@ -30,7 +30,7 @@ My work includes designing and implementing complete data pipelines: data collec
 
 ### 1. Skyline Weather - https://aqi-weather-0yre.onrender.com/
 A web application that provides real-time Weather and Air Quality Index (AQI) information along with forecast data and additional environmental insights and 
-"Aira" an advanced AI assistant providing context-aware health advice and data analytics.
+"Aira" an advanced AI assistant providing context-aware health advice and data analytics. I am also currently working on building an Android application of the same with all the features. I will link the google playstore link as soon as the project is hosted.     
 
 ### 2. Aerolens - https://sharankalyan-aerolens.hf.space/
 An Aircraft Model Recognition System built to identify the different types of Aircraft models using AI and Deep learning models.
