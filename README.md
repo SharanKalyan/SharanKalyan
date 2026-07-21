@@ -28,20 +28,23 @@ My work includes designing and implementing complete data pipelines: data collec
 
 # Here are some of my works:
 
-### 1. Skyline Weather - https://aqi-weather-0yre.onrender.com/
+### 1. Coin Said So - https://play.google.com/store/apps/details?id=com.sharankalyan.coinsaidso
+A Coin flip application that can be used to flip a coin is published and deployed in Google playstore
+
+### 2. Skyline Weather - https://aqi-weather-0yre.onrender.com/
 A web application that provides real-time Weather and Air Quality Index (AQI) information along with forecast data and additional environmental insights and 
 "Aira" an advanced AI assistant providing context-aware health advice and data analytics. I am also currently working on building an Android application of the same with all the features. I will link the google playstore link as soon as the project is hosted.     
 
-### 2. Aerolens - https://sharankalyan-aerolens.hf.space/
+### 3. Aerolens - https://sharankalyan-aerolens.hf.space/
 An Aircraft Model Recognition System built to identify the different types of Aircraft models using AI and Deep learning models.
 
-### 3. Virat Kohli ODI Score Prediction - https://virat-kohli-odi-predictions.streamlit.app/
+### 4. Virat Kohli ODI Score Prediction - https://virat-kohli-odi-predictions.streamlit.app/
 A Machine Learning model that predicts Virat Kohli’s ODI score based on historical match data and performance patterns.
 
-### 4. Virat Kohli ODI Performance Analysis - https://public.tableau.com/app/profile/sharankalyan/viz/ViratKohli-ODI/ViratKohliODIDashboard?publish=yes
+### 5. Virat Kohli ODI Performance Analysis - https://public.tableau.com/app/profile/sharankalyan/viz/ViratKohli-ODI/ViratKohliODIDashboard?publish=yes
 An interactive Tableau dashboard analyzing Virat Kohli’s ODI statistics, trends, and performance metrics.
 
-### 5. Credit Risk Prediction System - https://credit-card-approval-application.streamlit.app/
+### 6. Credit Risk Prediction System - https://credit-card-approval-application.streamlit.app/
 A Machine Learning classification application that predicts credit card approval risk based on applicant financial and demographic features.
 
 
