@@ -29,7 +29,7 @@ My work includes designing and implementing complete data pipelines: data collec
 # Here are some of my works:
 
 ### 1. Coin Said So - https://play.google.com/store/apps/details?id=com.sharankalyan.coinsaidso
-A Coin flip application that can be used to flip a coin is published and deployed in Google playstore
+An Android coin flip app built with modern development practices and published on the Google Play Store.
 
 ### 2. Skyline Weather - https://aqi-weather-0yre.onrender.com/
 A web application that provides real-time Weather and Air Quality Index (AQI) information along with forecast data and additional environmental insights and 
